@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi novia ❤️</title>
+    <style>
+        body {
+            background-color: #fff0f5; /* Rosa pastel suave */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden; /* Para que los corazones no creen barras de scroll */
+        }
+        .carta {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            z-index: 10; /* Para que quede encima de los corazones */
+        }
+        h1 { color: #ff4d6d; }
+        p { font-size: 1.1rem; color: #444; line-height: 1.6; }
+        
+        /* Efecto de corazones */
+        .corazon {
+            position: absolute;
+            color: #ff85a1;
+            font-size: 20px;
+            animation: flotar 5s linear infinite;
+        }
+        @keyframes flotar {
+            0% { transform: translateY(100vh); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-10vh); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+        for (let i = 0; i < 20; i++) {
+            let c = document.createElement('div');
+            c.innerHTML = '❤️';
+            c.className = 'corazon';
+            c.style.left = Math.random() * 100 + 'vw';
+            c.style.animationDelay = Math.random() * 5 + 's';
+            document.body.appendChild(c);
+        }
+    </script>
+
+    <div class="carta">
+        <h1>Mi amor,</h1>
+        <p>
+            Tres años caminando de la mano como mejores amigas, compartiendo risas, secretos y sueños. 
+            Quién nos iba a decir que, mientras construíamos esta complicidad tan increíble, 
+            estábamos también construyendo el amor más puro que he sentido jamás.<br><br>
+            
+            Darnos cuenta de lo que sentíamos fue como encajar la última pieza de un rompecabezas 
+            que siempre estuvo ahí. Ser tu novia es el regalo más grande que la vida me ha dado, 
+            porque estoy amando a mi mejor amiga, a mi confidente y a la persona que mejor me conoce.<br><br>
+            
+            Te amo demasiado. Gracias por elegirme para este nuevo camino juntas.
+        </p>
+
+        <iframe 
+            src=https://open.spotify.com/intl-es/track/6dOtVTDdiauQNBQEDOtlAB?si=abc66f7b22844847            width="100%" height="152" frameBorder="0" allowfullscreen="" 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+
+        <p><em>Siempre tuyas, por siempre juntas.</em></p>
+    </div>
+
+</body>
+</html>
